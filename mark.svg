@@ -1,0 +1,8 @@
+<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="#efd6a4">
+    <circle cx="32" cy="32" r="22" stroke-dasharray="31 3.56" transform="rotate(5 32 32)"/>
+    <path d="M12 12 52 52M12 52 52 12M32 2 38 25 61 32 38 38 32 62 26 38 3 32 26 25Z"/>
+    <ellipse cx="32" cy="32" rx="33" ry="10" transform="rotate(-34 32 32)"/>
+  </g>
+  <path fill="#fff2d6" fill-rule="evenodd" d="M32 0 36 27 59 32 36 37 32 64 28 37 5 32 28 27ZM32 24 28 32 32 40 36 32Z"/>
+</svg>

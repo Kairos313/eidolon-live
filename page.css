@@ -1,0 +1,62 @@
+@font-face{font-family:Marcellus;src:url(fonts/marcellus.woff2);font-display:swap}
+@font-face{font-family:Mona;src:url(fonts/mona.woff2);font-weight:200 900;font-display:swap}
+:root{color-scheme:dark;--edge:clamp(24px,7vw,180px);--gold:#e9cd91;--ink:#fffaef}
+*{box-sizing:border-box}
+body{margin:0;background:#090c14;color:var(--ink);font:450 16px/1.6 Mona,sans-serif}
+header,nav,.brand,.actions,.download{display:flex;align-items:center}
+header{position:absolute;inset:0 0 auto;z-index:2;justify-content:space-between;padding:32px var(--edge);text-shadow:0 1px 5px #000}
+.brand{font:400 24px Marcellus,serif;gap:12px}
+a{color:inherit;text-decoration:none;transition:color .2s,transform .2s,background .2s}
+a:hover{color:var(--gold)}
+nav,.actions{gap:28px;font-size:15px;font-weight:600}
+nav a,.actions a{padding-block:12px}
+.hero{isolation:isolate;position:relative;display:grid;align-items:center;min-height:max(100svh,700px);padding:115px var(--edge) 62px;background:linear-gradient(90deg,#090c14 50%,#191e2f)}
+.hero:before,.hero:after{content:"";position:absolute;inset:0;z-index:-1}
+.hero:before{left:32%;background:linear-gradient(#050815aa,transparent 30%,transparent 60%,#090c14),url(poster-jingyuan.webp) 36% 38%/cover;mask-image:linear-gradient(90deg,transparent,#0006 19%,#000 41%)}
+.hero:after{background:url(sky.svg) left center/auto 115% no-repeat;opacity:.5;mask-image:linear-gradient(90deg,black,transparent 65%)}
+.copy{max-width:min(47vw,650px);text-shadow:0 2px 6px #0007}
+.icon{display:block;margin:0 0 18px -10px}
+h1,h2,h3{font:400 1em/1.12 Marcellus,serif;letter-spacing:-.04em;margin:0}
+h1{font-size:clamp(62px,7vw,112px);margin:14px 0 18px}
+.kicker{color:var(--gold);font-size:12px;font-weight:650;letter-spacing:.18em;text-transform:uppercase}
+p{margin:0;max-width:42ch;font-size:clamp(17px,1.3vw,22px);color:#e1e3e9}
+.actions{margin:36px 0 20px;flex-wrap:wrap}
+.download{background:var(--ink);color:#151724;border-radius:48px;box-shadow:inset 0 0 0 3px var(--ink),inset 0 0 0 4px #ad9770;padding:16px 27px!important;gap:10px;text-shadow:none}
+.download:hover{background:#fce5b5;color:#111;transform:translateY(-2px)}
+small,footer{font-size:14px;color:#c5c6cf}
+.guide{padding:80px var(--edge)}
+h2{font-size:clamp(38px,4.7vw,82px);margin:12px 0 44px}
+.lineup,.columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3vw}
+.lineup a{font:400 clamp(18px,2vw,34px) Marcellus,serif}
+.lineup img{display:block;width:100%;margin-bottom:14px;transition:transform .25s}
+.lineup a:hover img{transform:translateY(-4px)}
+.lineup span{font:500 14px Mona,sans-serif;color:var(--gold);float:right;padding-top:.45em}
+.columns{margin-top:62px;padding-top:44px;border-top:1px solid #ffffff30}
+.columns h3{font-size:28px;color:var(--gold);margin-bottom:14px}
+.columns p{font-size:16px;color:#cecfd7}
+.columns a{text-decoration:underline;text-underline-offset:.2em}
+footer{padding:32px var(--edge);border-top:1px solid #ffffff26}
+@media(max-width:940px){
+  .hero{align-items:end;padding-block:44svh 56px}
+  .hero:before{inset:0 0 33%;mask-image:linear-gradient(#000 45%,transparent);background-position:34% 35%}
+  .hero:after{background-position:left bottom;opacity:.28}
+  .icon{display:none}
+  .copy{max-width:100%}
+  .lineup,.columns{grid-template-columns:1fr;gap:32px}
+  .columns p{max-width:62ch}
+  .guide{padding-block:54px}
+  .lineup a{font-size:25px}
+}
+@media(max-width:580px){
+  header{padding-block:16px;background:linear-gradient(#090c14ba,transparent)}
+  .brand{gap:7px;font-size:18px}
+  .brand img{width:32px}
+  nav{font-size:13px;gap:14px}
+  .actions{gap:6px;flex-direction:column;align-items:stretch;text-align:center;margin:24px 0 10px}
+  .download{justify-content:center}
+  .hero{padding-block:43svh 32px}
+  h1{font-size:13.6vw}
+  .kicker{font-size:10px}
+  small{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
