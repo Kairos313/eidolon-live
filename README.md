@@ -33,4 +33,8 @@ Requires an Apple silicon Mac running macOS 14 or later. This preview build is a
 
 This repository hosts the release page and downloads. Report issues with your macOS version, Mac model and the name of the clip.
 
-Free, non-commercial fan project. Honkai: Star Rail characters and Eidolon art © HoYoverse. Unaffiliated with HoYoverse.
+## License
+
+The [personal-use license](LICENSE.txt) lets you run the player for free on your own Macs. Please share the download link. The license does not permit resale, redistribution or commercial use of the app. The source code stays private.
+
+All three wallpapers are included. Rights to the characters and artwork stay with their respective owners. Honkai: Star Rail characters and Eidolon art © HoYoverse. Unaffiliated with HoYoverse.

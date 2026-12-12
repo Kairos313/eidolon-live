@@ -1,0 +1,38 @@
+Eidolon Live Personal Use License
+Version 1.0, 12 December 2026
+
+This license covers the original software in the compiled Eidolon Live
+Mac app, including version 0.1.0. The developer retains all rights in
+that software except those granted here.
+
+Personal use
+
+The developer gives you a free, nonexclusive, nontransferable license
+to download, install and run the app on Macs you own or control for
+your own personal, noncommercial use. You may keep backup copies.
+You may share a link to the download page.
+
+Limits
+
+This license gives you no right to sell, rent, sublicense, redistribute,
+modify or repackage the software, or to use it commercially. The source
+code remains private. These limits do not restrict rights you have
+under applicable law.
+
+Wallpapers and third-party material
+
+The app includes wallpapers featuring Jing Yuan, Acheron and Dan Heng.
+This software license grants no rights in the wallpapers, characters,
+artwork, names, trademarks or other third-party material. Those rights
+remain with their respective owners. Any separate licenses or permissions
+for that material continue to apply.
+
+Honkai: Star Rail characters and Eidolon art belong to HoYoverse and
+its respective rights holders. Eidolon Live is an independent fan
+project with no affiliation with or endorsement by HoYoverse.
+
+Warranty and liability
+
+The developer provides the software as is, without warranties of any
+kind, and disclaims liability for damages arising from its use to the
+extent permitted by law. Your mandatory legal rights are unaffected.
